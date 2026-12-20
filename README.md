@@ -1,183 +1,61 @@
-<!-- ==================== 1. HEADER BANNER ==================== -->
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Mohamed Larbaoui Banner" />
-</p>
+## Hey 👋, I'm Mohamed Larbaoui!
+<a href='https://www.linkedin.com/in/rahul-jha98/'><img align='left' alt="linkedin" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/linkedin.svg" height='18px'/></a>
+<a href='https://twitter.com/jharahul98/'><img align='left' alt="twitter" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/twitter.svg" height='18px'/></a>
+<a href='https://www.kaggle.com/rahuljha98/'><img alt="kaggle" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/561d474902b59c7429ec22bb73e225696c27b202/assets/kaggle.svg" height='18px'/></a>
 
-<!-- ==================== 2. TYPING ANIMATION ==================== -->
-<p align="center">
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
-</p>
 
-<!-- ==================== 3. SOCIAL BADGES ==================== -->
-<p align="center">
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn"/>
-  </a>
-  <a href="YOUR_YOUTUBE_URL" target="_blank">
-    <img src="https://shields.io" alt="YouTube"/>
-  </a>
-  <a href="YOUR_TWITTER_URL" target="_blank">
-    <img src="https://shields.io" alt="X"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
-    <img src="https://shields.io" alt="Email"/>
-  </a>
-  <img src="https://komarev.com" alt="Profile Views" />
-</p>
-
+I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, ML Engineer 🤖 or beginner level Designer 🎨) depending on what the project requires. I love exploring new tech stack 💻 and leveraging them to build cool stuffs 🛠️. 
+<br/>
 <br/>
 
-<!-- ==================== 4. ABOUT ME + ANIMATED COMPUTER SVG ==================== -->
-<img align="right" alt="Python Computer Animation" width="360px" src="./assets/python_computer.svg" />
+<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
+  
+### 🧐 More About Me:
 
-### 👨‍💻 About Me & My Vision
+- 🔭 &nbsp; I’m currently working on **youtube-audio-player**
+- 🤝 &nbsp; I’m looking to collaborate on [sheets-database](https://github.com/rahul-jha98/sheets-database)
+- 🌱 &nbsp; I’m currently learning Typescript; 
+- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/rahul-jha98?tab=repositories)
+- 🎨 &nbsp; Using [this svg](https://storyset.com/illustration/javascript-frameworks/amico) and Figma I made 👉
+- 💬 &nbsp; Ask me about anything tech related, I am happy to help;
+- 📫 &nbsp; Feel free to ping me on [LinkedIn](https://www.linkedin.com/in/rahul-jha98/)
+- 📝 &nbsp; Checkout my [resume](https://drive.google.com/file/d/1ZpR5pVBTnl_Qybq7GE3MGy1SB1JehVSE/view?usp=sharing)
+- 📚 &nbsp; When I am free, I read fantasy and fiction novels. Checkout my [Goodreads](https://www.goodreads.com/rahul-jha98) to see the book I have read
 
-Hello! I'm **Mohamed Larbaoui**, a passionate **Python Developer 🐍** and **Robotics Tinkerer 🤖** dedicated to building smart software solutions and bridging the gap between clean code and physical hardware.
+<br>
 
-- 🔭 &nbsp; **Currently Working On:** Advanced Python Desktop Applications (Tkinter / CustomTkinter) & Smart Automation Bots.
-- 🤖 &nbsp; **Hardware & Robotics:** Experimenting with Arduino, Raspberry Pi, sensors, and microcontrollers to bring code to life.
-- 🎨 &nbsp; **UI/UX Obsession:** I believe powerful backend code deserves a clean, eye-friendly, and intuitive user interface.
-- 🌱 &nbsp; **Always Learning:** Diving deeper into Embedded Systems, IoT protocols, and Artificial Intelligence.
-- 🤝 &nbsp; **Open to Collaborate:** Looking for exciting open-source Python tools, automation scripts, and robotics projects.
-- 💬 &nbsp; **Ask Me About:** Python, GUI Design, Web Scraping, SQL Databases, or Electronics!
+### 🔨 Languages and Tools:
+<a href="https://pytorch.org/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/pytorch/pytorch.svg" alt="pytorch" height="42px"/> </a> 
+<a href="https://www.tensorflow.org" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/tensorflow/tensorflow.svg" alt="tensorflow" height="42px"/> </a> 
+<a href="https://www.python.org" target="_blank"><img align="left" alt="Python" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/python/python.svg"></a>
+<a href="https://developer.android.com" target="_blank"> <img align="left" alt="Android" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/android/android.svg"> </a>
+<a href="https://kotlinlang.org" target="_blank"><img align="left" alt="Kotlin" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/kotlin/kotlin.svg"></a>
+<a href="https://www.java.com" target="_blank"><img align="left" alt="Java" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/java/java.svg"></a>
+<a href="https://firebase.google.com/" target="_blank"> <img align="left" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/firebase/firebase.svg" alt="firebase" height ="42px"/> </a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img align="left" alt="JavaScript" height ="42px"  src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/javascript/javascript.svg"> </a>
+<a href="https://www.typescriptlang.org/" target="_blank"><img align="left" alt="Typescirpt" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/typescript/typescript.svg"></a>
+<a href="https://reactjs.org/" target="_blank"> <img align="left" alt="React" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/react/react.svg"></a>
+<a href="https://nodejs.org" target="_blank"><img align="left" alt="Node.js" height ="42px" src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/node/node.svg"></a>
+<a href="https://git-scm.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/git-scm/git-scm.svg" align="left" alt="git" height='42px'/> </a>
+<a href="https://www.figma.com/" target="_blank"> <img src="https://raw.githubusercontent.com/rahul-jha98/github_readme_icons/main/language_and_tools/square/figma/figma.svg" alt="figma" height='42px'/> </a>
 
-<br clear="both"/>
-
----
-
-<!-- ==================== 5. PYTHON & ROBOTICS SHOWCASE ==================== -->
-<div align="center">
-
-### 🤖 Where Python Meets Robotics & Hardware
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://githubusercontent.com" width="110px" alt="Python Core" />
-      <h4>🐍 Clean & Scalable Python</h4>
-      <p>Building robust desktop apps, APIs, and intelligent automation engines with clean architecture.</p>
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/robot.svg" width="150px" alt="Animated Robot SVG" />
-      <h4>🦾 Robotics & Embedded Systems</h4>
-      <p>Controlling sensors, motors, and smart circuits with Python, Arduino & C++.</p>
-    </td>
-  </tr>
-</table>
----
-
-<!-- ==================== 6. TECH STACK & HARDWARE TOOLS ==================== -->
-<div align="center">
-
-### 🛠️ Tech Stack, Languages & Hardware Tools
-
-#### 🐍 Core Programming & GUI
-<p align="center">
-  <img src="https://skillicons.dev" alt="Programming Languages" />
-</p>
-
-#### 🤖 Robotics, Electronics & OS
-<p align="center">
-  <img src="https://skillicons.dev" alt="Robotics & Hardware" />
-</p>
-
-#### 🗄️ Databases, Design & Dev Tools
-<p align="center">
-  <img src="https://skillicons.dev" alt="Tools & Databases" />
-</p>
-
-</div>
-
----
-
-<!-- ==================== 7. FEATURED PROJECTS ==================== -->
-<div align="center">
-
-### 🚀 Featured Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🖥️ Smart Desktop Assistant (GUI)</h4>
-      <p align="center">
-        A feature-rich desktop assistant built with Python & Tkinter featuring custom light/dark themes, interactive widgets, and voice/text automation.
-      </p>
-      <p align="center">
-        <a href="https://github.com">
-          <img src="https://shields.io" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🤖 Autonomous Robotics Controller</h4>
-      <p align="center">
-        Hardware-software integration project using Python & Arduino to process sensor data in real-time and control robotic movement.
-      </p>
-      <p align="center">
-        <a href="https://github.com">
-          <img src="https://shields.io" />
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🕷️ Automated Web Scraper & API Tool</h4>
-      <p align="center">
-        High-speed data extraction and weather/analytics monitoring tool built with Python, Requests, and SQLite for structured storage.
-      </p>
-      <p align="center">
-        <a href="https://github.com">
-          <img src="https://shields.io" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">🎨 Custom Tkinter UI Kit</h4>
-      <p align="center">
-        A collection of modern, eye-friendly UI components, custom rating stars, and responsive layouts for Python desktop developers.
-      </p>
-      <p align="center">
-        <a href="https://github.com">
-          <img src="https://shields.io" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ==================== 8. GITHUB ANALYTICS & STATS ==================== -->
-<div align="center">
-
-### 📊 GitHub Analytics & Activity
-
-<p align="center">
-  <img height="180em" src="https://vercel.app" />
-  <img height="180em" src="https://vercel.app" />
-</p>
-
-<p align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://vercel.app" width="95%" />
-</p>
-
-</div>
-
----
-
-<!-- ==================== 9. FOOTER WAVE ==================== -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+<br>
 
 
-</div>
+### 📊 Github Stats
+<a href='https://github.com/rahul-jha98/github-stats-transparent'>
+  
+![Stats Overview](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/overview.svg)
+![Most Used Languages](https://raw.githubusercontent.com/rahul-jha98/github-stats-transparent/output/generated/languages.svg)
+
+</a>
+
+<br>
+
+### 🛠️ My Projects
+<a href="https://rahul-jha98.github.io/Artistify.ai/" target="_blank"> <img alt="artistify" src="./projects/artistify.svg" height="68" align="left"> </a>
+<a href="https://rahul-jha98.github.io/sheets-database/" target="_blank"> <img alt="sheetsdatabase" src="./projects/sheetsdatabase.svg"  height="68" align="left"> </a>
+<a href="https://github.com/rahul-jha98/README_icons" target="_blank"> <img alt="readmeicons" src="./projects/readmeicons.svg" height="68" align="left"> </a>
+<a href="https://thepasswordkeeper.netlify.app/" target="_blank"> <img alt="passwordkeeper" src="./projects/passwordkeeper.svg" height="68" align="left"> </a>
+<a href="https://github.com/rahul-jha98/PasswordKeeper" target="_blank"> <img alt="oxytracker" src="./projects/oxytracker.svg" height="68" align="left"> </a>
+<a href="https://wavelengths.netlify.app/" target="_blank"> <img alt="wavelength" src="./projects/wavelength.svg" height="68" align="left"> </a>
