@@ -12,15 +12,15 @@ I am a versatilist and easily adapt to different hats (Full Stack Web Developer 
   
 ### 🧐 More About Me:
 
-- 🔭 &nbsp; I’m currently working on **youtube-audio-player**
-- 🤝 &nbsp; I’m looking to collaborate on [sheets-database](https://github.com/rahul-jha98/sheets-database)
-- 🌱 &nbsp; I’m currently learning Typescript; 
-- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/rahul-jha98?tab=repositories)
-- 🎨 &nbsp; Using [this svg](https://storyset.com/illustration/javascript-frameworks/amico) and Figma I made 👉
-- 💬 &nbsp; Ask me about anything tech related, I am happy to help;
-- 📫 &nbsp; Feel free to ping me on [LinkedIn](https://www.linkedin.com/in/rahul-jha98/)
-- 📝 &nbsp; Checkout my [resume](https://drive.google.com/file/d/1ZpR5pVBTnl_Qybq7GE3MGy1SB1JehVSE/view?usp=sharing)
-- 📚 &nbsp; When I am free, I read fantasy and fiction novels. Checkout my [Goodreads](https://www.goodreads.com/rahul-jha98) to see the book I have read
+- 🔭 &nbsp; I’m Mohamed Larbaoui, a Python developer turning ideas into smart software
+- 🤝 &nbsp; I build clean, fast, and user-friendly desktop apps with Python and Tkinter.
+- 🌱 &nbsp; I connect apps to the world using APIs and manage data with SQLite and MySQL. 
+- 👨🏻‍💻 &nbsp; I write clean, structured, and maintainable Python code.
+- 🎨 &nbsp; Currently exploring Robotics and AI to build smarter systems
+- 💬 &nbsp; My projects include custom smart assistants, data scrapers, and productivity tools
+- 📫 &nbsp; Always learning new Python libraries and sharpening my problem-solving skills
+- 📝 &nbsp; Passionate about sharing coding knowledge and helping others learn Python
+- 📚 &nbsp; I am always open to collaborating on innovative open-source projects, freelance opportunities, and challenging software     development ventures.
 
 <br>
 
