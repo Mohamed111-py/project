@@ -1,61 +1,183 @@
-## Hey 👋, I'm Mohamed Larbaoui!
-<a href='YOUR_LINKEDIN_URL'><img align='left' alt="linkedin" src="https://githubusercontent.com" height='18px'/></a>
-<a href='YOUR_TWITTER_URL'><img align='left' alt="twitter" src="https://githubusercontent.com" height='18px'/></a>
-<a href='YOUR_KAGGLE_URL'><img alt="kaggle" src="https://githubusercontent.com" height='18px'/></a>
+<!-- ==================== 1. HEADER BANNER ==================== -->
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Mohamed Larbaoui Banner" />
+</p>
 
+<!-- ==================== 2. TYPING ANIMATION ==================== -->
+<p align="center">
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</p>
 
-I am a **Professional Python Developer 🐍** and an **Amateur Robotics Enthusiast 🤖** who easily adapts to different challenges (Desktop GUI Developer 🖥️, Automation & Scripting ⚙️, or Hardware Tinkerer 🔧) depending on what the project requires. I love exploring new tech stacks 💻 and leveraging them to build cool stuff 🛠️. 
+<!-- ==================== 3. SOCIAL BADGES ==================== -->
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn"/>
+  </a>
+  <a href="YOUR_YOUTUBE_URL" target="_blank">
+    <img src="https://shields.io" alt="YouTube"/>
+  </a>
+  <a href="YOUR_TWITTER_URL" target="_blank">
+    <img src="https://shields.io" alt="X"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://shields.io" alt="Email"/>
+  </a>
+  <img src="https://komarev.com" alt="Profile Views" />
+</p>
+
 <br/>
-<br/>
 
-<img align="right" alt="GIF" src="https://githubusercontent.com" width="360px"/>
-  
-### 🧐 More About Me:
+<!-- ==================== 4. ABOUT ME + ANIMATED COMPUTER SVG ==================== -->
+<img align="right" alt="Python Computer Animation" width="360px" src="./assets/python_computer.svg" />
 
-- 🔭 &nbsp; I’m currently working on **Python Desktop Apps & Automation Tools**
-- 🤝 &nbsp; I’m looking to collaborate on **Open-Source Python & Robotics Projects**
-- 🌱 &nbsp; I’m currently learning **Embedded Systems, IoT & Advanced UI Design**; 
-- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com)
-- 🎨 &nbsp; Passionate about crafting clean interfaces and smart hardware integrations 👉
-- 💬 &nbsp; Ask me about **Python, Tkinter, Automation, or Robotics**, I am happy to help;
-- 📫 &nbsp; Feel free to ping me on [LinkedIn](YOUR_LINKEDIN_URL)
-- 📝 &nbsp; Checkout my [resume](YOUR_RESUME_URL)
-- 🤖 &nbsp; When I am free, I love experimenting with microcontrollers, sensors, and building small robots!
+### 👨‍💻 About Me & My Vision
 
-<br>
+Hello! I'm **Mohamed Larbaoui**, a passionate **Python Developer 🐍** and **Robotics Tinkerer 🤖** dedicated to building smart software solutions and bridging the gap between clean code and physical hardware.
 
-### 🔨 Languages and Tools:
-<a href="https://python.org" target="_blank"><img align="left" alt="Python" height ="42px" src="https://githubusercontent.com"></a>
-<a href="https://pytorch.org" target="_blank"> <img align="left" src="https://githubusercontent.com" alt="pytorch" height="42px"/> </a> 
-<a href="https://tensorflow.org" target="_blank"> <img align="left" src="https://githubusercontent.com" alt="tensorflow" height="42px"/> </a> 
-<a href="https://arduino.cc" target="_blank"> <img align="left" alt="Arduino" height ="42px" src="https://githubusercontent.com"> </a>
-<a href="https://raspberrypi.org" target="_blank"><img align="left" alt="Raspberry Pi" height ="42px" src="https://githubusercontent.com"></a>
-<a href="https://cplusplus.com" target="_blank"><img align="left" alt="C++" height ="42px" src="https://githubusercontent.com"></a>
-<a href="https://sqlite.org" target="_blank"> <img align="left" src="https://githubusercontent.com" alt="SQLite" height ="42px"/> </a>
-<a href="https://mozilla.org" target="_blank"> <img align="left" alt="JavaScript" height ="42px"  src="https://githubusercontent.com"> </a>
-<a href="https://whatwg.org" target="_blank"><img align="left" alt="HTML5" height ="42px" src="https://githubusercontent.com"></a>
-<a href="https://w3.org" target="_blank"> <img align="left" alt="CSS3" height ="42px" src="https://githubusercontent.com"> </a>
-<a href="https://linux.org" target="_blank"><img align="left" alt="Linux" height ="42px" src="https://githubusercontent.com"></a>
-<a href="https://git-scm.com" target="_blank"> <img src="https://githubusercontent.com" align="left" alt="git" height='42px'/> </a>
-<a href="https://figma.com" target="_blank"> <img src="https://githubusercontent.com" alt="figma" height='42px'/> </a>
+- 🔭 &nbsp; **Currently Working On:** Advanced Python Desktop Applications (Tkinter / CustomTkinter) & Smart Automation Bots.
+- 🤖 &nbsp; **Hardware & Robotics:** Experimenting with Arduino, Raspberry Pi, sensors, and microcontrollers to bring code to life.
+- 🎨 &nbsp; **UI/UX Obsession:** I believe powerful backend code deserves a clean, eye-friendly, and intuitive user interface.
+- 🌱 &nbsp; **Always Learning:** Diving deeper into Embedded Systems, IoT protocols, and Artificial Intelligence.
+- 🤝 &nbsp; **Open to Collaborate:** Looking for exciting open-source Python tools, automation scripts, and robotics projects.
+- 💬 &nbsp; **Ask Me About:** Python, GUI Design, Web Scraping, SQL Databases, or Electronics!
 
-<br>
+<br clear="both"/>
+
+---
+
+<!-- ==================== 5. PYTHON & ROBOTICS SHOWCASE ==================== -->
+<div align="center">
+
+### 🤖 Where Python Meets Robotics & Hardware
+
+<table width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://githubusercontent.com" width="110px" alt="Python Core" />
+      <h4>🐍 Clean & Scalable Python</h4>
+      <p>Building robust desktop apps, APIs, and intelligent automation engines with clean architecture.</p>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/robot.svg" width="150px" alt="Animated Robot SVG" />
+      <h4>🦾 Robotics & Embedded Systems</h4>
+      <p>Controlling sensors, motors, and smart circuits with Python, Arduino & C++.</p>
+    </td>
+  </tr>
+</table>
+---
+
+<!-- ==================== 6. TECH STACK & HARDWARE TOOLS ==================== -->
+<div align="center">
+
+### 🛠️ Tech Stack, Languages & Hardware Tools
+
+#### 🐍 Core Programming & GUI
+<p align="center">
+  <img src="https://skillicons.dev" alt="Programming Languages" />
+</p>
+
+#### 🤖 Robotics, Electronics & OS
+<p align="center">
+  <img src="https://skillicons.dev" alt="Robotics & Hardware" />
+</p>
+
+#### 🗄️ Databases, Design & Dev Tools
+<p align="center">
+  <img src="https://skillicons.dev" alt="Tools & Databases" />
+</p>
+
+</div>
+
+---
+
+<!-- ==================== 7. FEATURED PROJECTS ==================== -->
+<div align="center">
+
+### 🚀 Featured Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🖥️ Smart Desktop Assistant (GUI)</h4>
+      <p align="center">
+        A feature-rich desktop assistant built with Python & Tkinter featuring custom light/dark themes, interactive widgets, and voice/text automation.
+      </p>
+      <p align="center">
+        <a href="https://github.com">
+          <img src="https://shields.io" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🤖 Autonomous Robotics Controller</h4>
+      <p align="center">
+        Hardware-software integration project using Python & Arduino to process sensor data in real-time and control robotic movement.
+      </p>
+      <p align="center">
+        <a href="https://github.com">
+          <img src="https://shields.io" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🕷️ Automated Web Scraper & API Tool</h4>
+      <p align="center">
+        High-speed data extraction and weather/analytics monitoring tool built with Python, Requests, and SQLite for structured storage.
+      </p>
+      <p align="center">
+        <a href="https://github.com">
+          <img src="https://shields.io" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">🎨 Custom Tkinter UI Kit</h4>
+      <p align="center">
+        A collection of modern, eye-friendly UI components, custom rating stars, and responsive layouts for Python desktop developers.
+      </p>
+      <p align="center">
+        <a href="https://github.com">
+          <img src="https://shields.io" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<!-- ==================== 8. GITHUB ANALYTICS & STATS ==================== -->
+<div align="center">
+
+### 📊 GitHub Analytics & Activity
+
+<p align="center">
+  <img height="180em" src="https://vercel.app" />
+  <img height="180em" src="https://vercel.app" />
+</p>
+
+<p align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://vercel.app" width="95%" />
+</p>
+
+</div>
+
+---
+
+<!-- ==================== 9. FOOTER WAVE ==================== -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
 
-### 📊 Github Stats
-<a href='https://github.com'>
-  
-![Stats Overview](https://vercel.app)
-![Most Used Languages](https://vercel.app)
-
-</a>
-
-<br>
-
-### 🛠️ My Projects
-<a href="https://github.com" target="_blank"> <img alt="project1" src="https://shields.io" height="45" align="left"> </a>
-<a href="https://github.com" target="_blank"> <img alt="project2" src="https://shields.io" height="45" align="left"> </a>
-<a href="https://github.com" target="_blank"> <img alt="project3" src="https://shields.io" height="45" align="left"> </a>
-<a href="https://github.com" target="_blank"> <img alt="project4" src="https://shields.io" height="45" align="left"> </a>
-<a href="https://github.com" target="_blank"> <img alt="project5" src="https://shields.io" height="45" align="left"> </a>
-<a href="https://github.com" target="_blank"> <img alt="project6" src="https://shields.io" height="45" align="left"> </a>
+</div>
